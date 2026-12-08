@@ -1,0 +1,47 @@
+{
+  "syft": {
+    "application": "syft",
+    "buildDate": "2026-10-19T18:54:46Z",
+    "compiler": "gc",
+    "gitCommit": "f15c3343e29dfb20cf6d82c820e7090b49808c96",
+    "gitDescription": "v1.55.0",
+    "goVersion": "go1.26.8",
+    "platform": "linux/amd64",
+    "schemaVersion": "16.1.11",
+    "version": "1.55.0"
+  },
+  "trivy": {
+    "Version": "0.76.1",
+    "VulnerabilityDB": {
+      "Version": 2,
+      "NextUpdate": "2026-12-08T13:03:22.937857818Z",
+      "UpdatedAt": "2026-12-07T13:03:22.937858219Z",
+      "DownloadedAt": "2026-12-08T02:57:54.735050683Z"
+    },
+    "JavaDB": {
+      "Version": 1,
+      "NextUpdate": "2026-12-11T00:58:21.392358852Z",
+      "UpdatedAt": "2026-12-08T00:58:21.392359393Z",
+      "DownloadedAt": "2026-12-08T02:58:11.340812266Z"
+    }
+  },
+  "grype": {
+    "application": "grype",
+    "buildDate": "2026-10-19T20:26:34Z",
+    "compiler": "gc",
+    "gitCommit": "afe2742527d98d822da06c9f32eed86fe3d193e0",
+    "gitDescription": "v0.121.0",
+    "goVersion": "go1.26.8",
+    "platform": "linux/amd64",
+    "supportedDbSchema": 6,
+    "syftVersion": "v1.55.0",
+    "version": "0.121.0"
+  },
+  "grype_db": {
+    "schemaVersion": "v6.1.10",
+    "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-07T00:24:14Z_1796624964.tar.zst?checksum=sha256%3A78c2acbe4df16b06bb03f7803e072cd852fcbfc24024b961954e92a123455205",
+    "built": "2026-12-07T06:29:24Z",
+    "path": "/home/runner/.cache/grype/db/6/vulnerability.db",
+    "valid": true
+  }
+}
